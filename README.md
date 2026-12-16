@@ -40,7 +40,7 @@ The repository should be organized as follows:
 ```text
 .
 ├── README.md
-├── angrist_lang_oreopoulos_complete_project.ipynb
+├── project.ipynb
 ├── requirements.txt
 ├── data/
 │   └── STAR_public_use.dta
