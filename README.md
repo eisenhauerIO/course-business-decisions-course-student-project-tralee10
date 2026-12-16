@@ -33,52 +33,6 @@ The analysis uses the publicly available `STAR_public_use.dta` dataset from the 
 
 The dataset includes treatment assignment, student characteristics, high-school academic performance, program participation, first- and second-year GPA, academic probation, good standing, and credits earned.
 
-## Methods and analysis
-
-The main empirical approach is ordinary least squares (OLS) regression with heteroskedasticity-robust standard errors. The primary replication specifications include the baseline controls used in the original paper. The notebook independently implements the analyses in Python; it does not execute the original Stata programs.
-
-The notebook includes:
-
-### Replication
-
-- Descriptive statistics and randomized-group counts.
-- A baseline-balance visualization using standardized mean differences.
-- Replication of selected regression results from **Table 5** (first-year outcomes) and **Table 6** (first- and second-year outcomes).
-- Comparisons of selected Python estimates with the corresponding published estimates.
-- A replication diagnostic showing that the selected Table 6 SFSP coefficients, robust standard errors, and sample sizes match the published values to three decimal places.
-- A Python recreation of the first-year GPA distribution analysis from **Figure 1**.
-
-The notebook reports its own calculated results and compares them numerically with the paper. It does not rely on pasted screenshots of the original tables. The replication is selective rather than a reproduction of every table and figure in the article.
-
-### Additional visualizations
-
-- Number of students assigned to each randomized group.
-- Baseline characteristics across assignment groups.
-- Average GPA by assignment group, year, and gender.
-- Academic probation rates by assignment group and year.
-- SFSP regression estimates for GPA and probation outcomes, by gender and year.
-
-### Robustness and further analysis
-
-- Adjusted versus unadjusted specifications.
-- HC1 versus HC3 heteroskedasticity-robust standard errors.
-- Sensitivity to including students classified as no-shows.
-- A pooled interaction model that directly tests whether the SFSP effect differs by gender.
-
-### Extension: Effects by high-school GPA group
-
-The extension estimates women's SFSP effects on first- and second-year GPA across the three high-school GPA groups and uses joint Wald tests to assess whether the effects differ across groups. The notebook treats this as exploratory subgroup analysis and interprets the joint tests rather than relying only on individual subgroup p-values.
-
-## Main findings
-
-- The Python implementation reproduces the selected published Table 6 SFSP estimates, robust standard errors, and sample sizes to three decimal places.
-- The estimated SFSP effects for women are positive for GPA and negative for academic probation in both academic years.
-- The formal gender interaction test finds a statistically significant women–men difference for **second-year GPA**, but not for first-year GPA or the probation outcomes.
-- The main positive GPA pattern for women is broadly similar across the alternative specifications examined, although some probation results are close to conventional significance thresholds.
-- The extension does not find statistically significant joint evidence that women's SFSP GPA effects differ across high-school GPA groups.
-
-These findings concern the combined program offer. Because SFSP includes both academic support and financial incentives, this analysis cannot separately identify the contribution of each component. The notebook also discusses limitations involving subgroup precision, missing outcomes, generalizability, and interpretation of possible mechanisms.
-
 ## Project structure
 
 The repository should be organized as follows:
