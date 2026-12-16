@@ -3,7 +3,6 @@
 
 
 # Replication Project: Incentives and Services for College Achievement
----
 
 ## Overview
 
