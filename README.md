@@ -119,7 +119,7 @@ Run the notebook from the repository's root directory so that its relative data 
 
 1. Clone or download the repository.
 2. Make sure `STAR_public_use.dta` is located at `data/STAR_public_use.dta`.
-3. Open `angrist_lang_oreopoulos_complete_project.ipynb` in Visual Studio Code or Jupyter Notebook.
+3. Open `project.ipynb` in Visual Studio Code or Jupyter Notebook.
 4. Select the Python environment you intend to use.
 5. Install the required packages:
 
