@@ -4,7 +4,7 @@
 
 # Replication Project: Incentives and Services for College Achievement
 
-## Overview
+Travis Lee · ECON 481 Final Project · University of Washington
 
 This project replicates selected results from:
 
